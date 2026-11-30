@@ -1,0 +1,7 @@
+interface:
+  display_name: "Strategerium"
+  short_description: "Approval-gated contract and independent verification"
+  default_prompt: "Use $strategerium to govern this complex task with an approved contract, explicit Emperor approval gate, and independent completion review. Commissioned Thirdus may also invoke this workflow within the Emperor's objective."
+
+policy:
+  allow_implicit_invocation: false
